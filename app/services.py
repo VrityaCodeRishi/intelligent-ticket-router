@@ -54,6 +54,18 @@ class TicketClassifier:
 
         return predicted_team, confidence, probabilities_dict
 
+    def predict_batch(self, arrays: np.ndarray) -> np.ndarray:
+        """Return probability distributions for a batch of padded sequences."""
+        return self._model.predict(arrays, verbose=0)
+
+    @property
+    def label_classes(self) -> np.ndarray:
+        return self._label_encoder.classes_
+
+    @property
+    def config(self) -> dict:
+        return self._config
+
 
 @lru_cache(maxsize=1)
 def get_classifier() -> TicketClassifier:

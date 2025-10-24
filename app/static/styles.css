@@ -179,6 +179,53 @@ p {
   gap: 0.65rem;
 }
 
+.feedback-controls {
+  margin-top: 1.5rem;
+  padding-top: 1.2rem;
+  border-top: 1px solid rgba(148, 163, 184, 0.18);
+}
+
+.feedback-controls p {
+  color: var(--muted-strong);
+  margin-bottom: 0.75rem;
+}
+
+.feedback-buttons {
+  display: flex;
+  gap: 0.75rem;
+}
+
+.feedback-buttons button {
+  flex: 1;
+  padding: 0.65rem 0.9rem;
+  border-radius: 10px;
+  border: 1px solid rgba(148, 163, 184, 0.4);
+  background: rgba(148, 163, 184, 0.12);
+  color: var(--text);
+  cursor: pointer;
+  font-weight: 600;
+  transition: transform 0.15s ease, border-color 0.15s ease,
+    background 0.15s ease;
+}
+
+.feedback-buttons button:hover:not(:disabled) {
+  transform: translateY(-1px);
+  border-color: var(--accent);
+  background: rgba(56, 189, 248, 0.18);
+}
+
+.feedback-buttons button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.feedback-status {
+  min-height: 1rem;
+  font-size: 0.85rem;
+  color: var(--muted);
+  margin-top: 0.5rem;
+}
+
 .probability-item {
   display: flex;
   justify-content: space-between;
@@ -223,6 +270,68 @@ p {
   letter-spacing: 0.08em;
 }
 
+.history-card .feedback-tag {
+  display: inline-block;
+  margin-left: 0.6rem;
+  padding: 0.2rem 0.6rem;
+  border-radius: 999px;
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+}
+
+.history-card .feedback-tag.correct {
+  background: rgba(52, 211, 153, 0.18);
+  color: var(--success);
+}
+
+.history-card .feedback-tag.incorrect {
+  background: rgba(248, 113, 113, 0.18);
+  color: var(--error);
+}
+
+.metrics h2 {
+  margin-top: 0;
+  margin-bottom: 1.5rem;
+}
+
+.metrics-grid {
+  display: grid;
+  gap: 1.5rem;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+}
+
+.chart-card {
+  background: rgba(15, 23, 42, 0.55);
+  border: 1px solid rgba(148, 163, 184, 0.18);
+  border-radius: 14px;
+  padding: 1.1rem 1.3rem;
+  box-shadow: inset 0 0 0 1px rgba(148, 163, 184, 0.05);
+}
+
+.chart-card h3 {
+  margin: 0 0 0.75rem;
+  font-size: 1rem;
+  color: var(--muted-strong);
+}
+
+.feedback-summary {
+  margin-top: 2rem;
+  padding: 1.2rem 1.4rem;
+  border-radius: 14px;
+  border: 1px solid rgba(148, 163, 184, 0.18);
+  background: rgba(15, 23, 42, 0.5);
+}
+
+.feedback-summary h3 {
+  margin: 0 0 0.5rem;
+}
+
+.feedback-summary p {
+  color: var(--muted);
+  margin: 0;
+}
+
 .footer {
   margin-top: auto;
   padding: 1.5rem;
@@ -252,5 +361,9 @@ code {
 
   .result-card {
     margin-bottom: 1.5rem;
+  }
+
+  .feedback-buttons {
+    flex-direction: column;
   }
 }

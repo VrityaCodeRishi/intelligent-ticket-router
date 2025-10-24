@@ -112,13 +112,16 @@ Training on the 7,200-ticket corpus (80/20 train/test split) reaches ≈99.7 %
 
 - **FastAPI backend** (`app/main.py`) with REST endpoints:
   - `POST /api/tickets` routes a ticket and persists the result.
+  - `POST /api/tickets/{ticket_id}/feedback` captures user validation (correct/incorrect).
   - `GET /api/tickets` retrieves the latest submissions.
+  - `GET /api/metrics` returns train/test accuracy, per-class breakdown, and user-feedback accuracy.
 - **SQLite persistence** (`app/database.py`, `app/models.py`) keeps tickets in `app/tickets.db`.
 - **Reusable model service** (`app/services.py`) ensures consistent preprocessing and prediction.
 - **Rich front end** (`app/templates/index.html`, `app/static/styles.css`, `app/static/app.js`):
   - Form for subject/description input.
   - Real-time prediction summary with confidence sparkline.
-  - Recent ticket history display.
+  - Feedback widget so users can grade each prediction.
+  - Metrics panel with Chart.js visualisations (train vs. test, per-class, live feedback accuracy).
 
 ---
 

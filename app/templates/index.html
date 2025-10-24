@@ -5,6 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Intelligent Ticket Router</title>
     <link rel="stylesheet" href="/static/styles.css" />
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
   </head>
   <body>
     <header class="hero">
@@ -53,10 +54,38 @@
           <p class="predicted-team"></p>
           <p class="confidence"></p>
           <div class="probability-list"></div>
+          <div class="feedback-controls" hidden>
+            <p>Was this routing correct?</p>
+            <div class="feedback-buttons">
+              <button type="button" id="feedback-yes">Yes</button>
+              <button type="button" id="feedback-no">No</button>
+            </div>
+            <p class="feedback-status"></p>
+          </div>
         </div>
 
         <h2 class="history-title">Recent Tickets</h2>
         <div id="history" class="history"></div>
+      </section>
+
+      <section class="panel metrics">
+        <h2>Model Metrics</h2>
+        <div class="metrics-grid">
+          <div class="chart-card">
+            <h3>Train vs Test Accuracy</h3>
+            <canvas id="train-test-chart"></canvas>
+          </div>
+          <div class="chart-card">
+            <h3>Per-Class Accuracy</h3>
+            <canvas id="per-class-chart"></canvas>
+          </div>
+        </div>
+        <div class="feedback-summary">
+          <h3>User Feedback</h3>
+          <p class="feedback-copy">
+            Waiting for feedback responses...
+          </p>
+        </div>
       </section>
     </main>
 
