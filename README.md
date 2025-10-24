@@ -1,6 +1,6 @@
 # Intelligent Routing of Tickets
 
-An end–to–end workflow for building, training, evaluating, and serving an intelligent ticket routing system. The project creates a synthetic support ticket corpus, trains an LSTM-based classifier to assign tickets to the correct internal team, and exposes both a CLI predictor and a full-stack FastAPI web experience for routing new tickets and persisting them.
+An end–to–end workflow for building, training, evaluating, and serving an intelligent ticket routing system. The project creates a synthetic support ticket corpus, trains a Bidirectional LSTM RNN based classifier to assign tickets to the correct internal team, and exposes both a CLI predictor and a full-stack FastAPI web experience for routing new tickets and persisting them.
 
 ![Sample Prediction](images/results.png)
 
