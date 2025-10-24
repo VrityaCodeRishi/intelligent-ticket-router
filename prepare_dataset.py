@@ -619,7 +619,7 @@ def main() -> None:
     df = generate_dataset()
     df.to_csv(DATASET_PATH, index=False)
 
-    print(f"✅ Dataset created with {len(df)} tickets")
+    print(f"Dataset created with {len(df)} tickets")
     print("\nTeam distribution:")
     print(df['team_label'].value_counts())
     print(f"\nUnique tickets: {df['ticket_text'].nunique()}")
