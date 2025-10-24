@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Intelligent Ticket Router</title>
+    <link rel="stylesheet" href="/static/styles.css" />
+  </head>
+  <body>
+    <header class="hero">
+      <div class="hero-content">
+        <h1>Intelligent Ticket Router</h1>
+        <p>
+          Submit a support ticket and let the model instantly route it to the
+          right team. Review the prediction, confidence, and full probability
+          breakdown before it gets saved.
+        </p>
+      </div>
+    </header>
+
+    <main class="container">
+      <section class="panel">
+        <form id="ticket-form" class="ticket-form">
+          <h2>Create Ticket</h2>
+
+          <label for="subject">Subject <span class="optional">(optional)</span></label>
+          <input
+            type="text"
+            id="subject"
+            name="subject"
+            maxlength="255"
+            placeholder="e.g. Unable to access payroll portal"
+          />
+
+          <label for="description">Describe the issue</label>
+          <textarea
+            id="description"
+            name="description"
+            minlength="5"
+            maxlength="2000"
+            placeholder="Provide as much detail as possible..."
+            required
+          ></textarea>
+
+          <button type="submit" id="submit-btn">Route Ticket</button>
+          <p id="form-feedback" class="form-feedback"></p>
+        </form>
+      </section>
+
+      <section class="panel results">
+        <div class="result-card" hidden>
+          <h2>Prediction</h2>
+          <p class="predicted-team"></p>
+          <p class="confidence"></p>
+          <div class="probability-list"></div>
+        </div>
+
+        <h2 class="history-title">Recent Tickets</h2>
+        <div id="history" class="history"></div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p>
+        Powered by your trained ticket routing model. Run locally with
+        <code>uvicorn app.main:app --reload</code>.
+      </p>
+    </footer>
+
+    <script src="/static/app.js" type="module"></script>
+  </body>
+</html>

@@ -1,0 +1,33 @@
+# Byte-compiled / optimized files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+.venv/
+env/
+.env
+
+# Model artifacts (regenerate via preprocessing/training)
+models/
+
+# Synthetic dataset outputs (regenerate via prepare_dataset.py)
+dataset/ticket_dataset.csv
+
+# Local database
+app/tickets.db
+
+# Logs
+*.log
+
+# Local config overrides
+*.env.*
+*.local
+
+# macOS
+.DS_Store
+
+# Generated visuals (keep curated assets like results.png)
+images/training_history.png
+images/confusion_matrix.png
