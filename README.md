@@ -130,6 +130,6 @@ Training on the 7,200-ticket corpus (80/20 train/test split) reaches ≈99.7 %
 
 ---
 
-## License
+## Author
 
-This project is provided as-is for educational and experimental use. Adapt freely to your organisation’s needs.
+Anubhav Mandarwal ([Anubhav Mandarwal](https://github.com/VrityaCodeRishi))
