@@ -60,10 +60,6 @@ Training on the 7,200-ticket corpus (80/20 train/test split) reaches ≈99.7 %
    ```bash
    pip install -r requirements.txt
    ```
-   If you are not using a requirements file, ensure the following key packages are installed:
-   ```
-   pip install tensorflow fastapi uvicorn sqlalchemy jinja2 python-multipart scikit-learn pandas numpy matplotlib seaborn
-   ```
 
 ---
 
@@ -122,14 +118,6 @@ Training on the 7,200-ticket corpus (80/20 train/test split) reaches ≈99.7 %
   - Real-time prediction summary with confidence sparkline.
   - Feedback widget so users can grade each prediction.
   - Metrics panel with Chart.js visualisations (train vs. test, per-class, live feedback accuracy).
-
----
-
-## Extending or Deploying
-
-- Swap SQLite for Postgres or another RDBMS by updating `DATABASE_URL` in `app/database.py`.
-- Containerize with Docker by copying the project files, running the pipeline steps, and exposing `uvicorn`.
-- Replace the LSTM model with a transformer-based encoder for improved generalization; the service layer already abstracts prediction.
 
 ---
 
